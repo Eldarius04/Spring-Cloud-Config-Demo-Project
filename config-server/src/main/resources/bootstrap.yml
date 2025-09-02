@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: my-client-app
+  cloud:
+    config:
+      uri: http://localhost:8888
+  profiles:
+    active: dev
